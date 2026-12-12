@@ -58,7 +58,7 @@ def main():
                    SESSION_DRIVER='array',DB_SSLMODE='prefer')
         deadline=time.monotonic()+24
         while True:
-            p=sh(['docker','exec',name,'pg_isready','-U',db_user,'-d',db_user],timeout=6,check=False)
+            p=sh(['docker','exec',name,'pg_isready','-h','127.0.0.1','-U',db_user,'-d',db_user],timeout=6,check=False)
             if p.returncode==0:break
             if time.monotonic()>deadline:
                 raise RuntimeError('Disposable Postgres did not become ready')
@@ -105,7 +105,7 @@ def main():
                     p.communicate()
                 for f in ready+[go]:f.unlink(missing_ok=True)
         details={
-            'test':'Postgres 16 Docker isolated, shared DB, independent PHP processes',
+            'test':'PostgreSQL 19 Docker isolated, shared DB, independent PHP processes',
             'rounds':outcomes,'exactly_one_success_each_round':True,
             'lost_updates':0,'loopback_only':True,
             'production_server_or_data_touched':False,
