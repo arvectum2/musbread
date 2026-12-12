@@ -44,8 +44,8 @@ def main():
             '-e','POSTGRES_DB='+db_user,
             '-p','127.0.0.1::5432',
             '--memory=400m','--cpus=2',
-            '--tmpfs','/var/lib/postgresql/data:rw,noexec,nosuid,size=192m',
-            'pgvector/pgvector:pg16'],timeout=35)
+            '--tmpfs','/var/lib/postgresql:rw,noexec,nosuid,size=192m',
+            'pgvector/pgvector:0.8.7-pg19-bookworm'],timeout=35)
         container=name
         port_result=sh(['docker','port',name,'5432/tcp']).stdout.strip()
         if not port_result.startswith('127.0.0.1:'):
