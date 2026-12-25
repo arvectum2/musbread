@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import { qaEventDates } from "./qa-event-dates";
 
 test("реальный вход и редактор материалов в MoonShine", async ({ page }) => {
   await page.goto("/admin/login");
@@ -103,6 +104,7 @@ test("реальный вход и редактор материалов в Moon
   await expect(page).toHaveURL(/museum-entry-form-page\/\d+/,{timeout:10_000});
 
   // CP-12 acceptance: create an actual event through the MoonShine browser UI.
+  const qaDates = qaEventDates(new Date());
   await page.goto("/admin/resource/museum-event-resource/museum-event-form-page");
   await expect(page.locator('input[name="title"]')).toBeVisible();
   await expect(page.locator('input[name="unpublish_at"]')).toBeVisible();
@@ -112,7 +114,7 @@ test("реальный вход и редактор материалов в Moon
   await page.locator('textarea[name="seo_description"]').fill('QA: META DESCRIPTION СОБЫТИЯ');
   await page.locator('input[name="slug"]').fill('qa-browser-event');
   await page.locator('input[name="category"]').fill('Тестовая экскурсия');
-  await page.locator('input[name="starts_at"]').fill('2026-11-20');
+  await page.locator('input[name="starts_at"]').fill(qaDates.published);
   await page.locator('textarea[name="excerpt"]').fill('Тестовый анонс события');
   await page.locator('textarea[name="body"]').fill('Описание тестового события');
   await page.locator('select[name="status"]').selectOption('published');
@@ -124,7 +126,7 @@ test("реальный вход и редактор материалов в Moon
   await page.locator('input[name="title"]').fill('QA: закрытый черновик');
   await page.locator('input[name="slug"]').fill('qa-private-draft');
   await page.locator('input[name="category"]').fill('Тест');
-  await page.locator('input[name="starts_at"]').fill('2026-11-21');
+  await page.locator('input[name="starts_at"]').fill(qaDates.draft);
   await page.locator('textarea[name="excerpt"]').fill('Тестовый черновик');
   await page.locator('textarea[name="body"]').fill('Не публиковать');
   await page.locator('select[name="status"]').selectOption('draft');
