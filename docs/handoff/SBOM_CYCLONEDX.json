@@ -459,7 +459,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:guzzlehttp/guzzle@8.2.0",
+      "bom-ref": "composer:guzzlehttp/guzzle@8.8.1",
       "name": "guzzlehttp/guzzle",
       "licenses": [
         {
@@ -490,12 +490,12 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "8.2.0",
-      "purl": "pkg:composer/guzzlehttp/guzzle@8.2.0"
+      "version": "8.8.1",
+      "purl": "pkg:composer/guzzlehttp/guzzle@8.8.1"
     },
     {
       "type": "library",
-      "bom-ref": "composer:guzzlehttp/promises@3.0.2",
+      "bom-ref": "composer:guzzlehttp/promises@3.2.0",
       "name": "guzzlehttp/promises",
       "licenses": [
         {
@@ -526,12 +526,12 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "3.0.2",
-      "purl": "pkg:composer/guzzlehttp/promises@3.0.2"
+      "version": "3.2.0",
+      "purl": "pkg:composer/guzzlehttp/promises@3.2.0"
     },
     {
       "type": "library",
-      "bom-ref": "composer:guzzlehttp/psr7@3.1.0",
+      "bom-ref": "composer:guzzlehttp/psr7@3.7.0",
       "name": "guzzlehttp/psr7",
       "licenses": [
         {
@@ -562,8 +562,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "3.1.0",
-      "purl": "pkg:composer/guzzlehttp/psr7@3.1.0"
+      "version": "3.7.0",
+      "purl": "pkg:composer/guzzlehttp/psr7@3.7.0"
     },
     {
       "type": "library",
@@ -675,7 +675,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:laravel/framework@v13.43.0",
+      "bom-ref": "composer:laravel/framework@v13.46.0",
       "name": "laravel/framework",
       "licenses": [
         {
@@ -706,8 +706,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v13.43.0",
-      "purl": "pkg:composer/laravel/framework@v13.43.0"
+      "version": "v13.46.0",
+      "purl": "pkg:composer/laravel/framework@v13.46.0"
     },
     {
       "type": "library",
@@ -783,7 +783,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:laravel/pint@v1.32.1",
+      "bom-ref": "composer:laravel/pint@v1.32.2",
       "name": "laravel/pint",
       "licenses": [
         {
@@ -814,8 +814,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v1.32.1",
-      "purl": "pkg:composer/laravel/pint@v1.32.1"
+      "version": "v1.32.2",
+      "purl": "pkg:composer/laravel/pint@v1.32.2"
     },
     {
       "type": "library",
@@ -927,7 +927,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:league/commonmark@2.10.3",
+      "bom-ref": "composer:league/commonmark@2.11.1",
       "name": "league/commonmark",
       "licenses": [
         {
@@ -958,8 +958,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "2.10.3",
-      "purl": "pkg:composer/league/commonmark@2.10.3"
+      "version": "2.11.1",
+      "purl": "pkg:composer/league/commonmark@2.11.1"
     },
     {
       "type": "library",
@@ -1395,7 +1395,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:nesbot/carbon@3.14.2",
+      "bom-ref": "composer:nesbot/carbon@3.15.2",
       "name": "nesbot/carbon",
       "licenses": [
         {
@@ -1426,8 +1426,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "3.14.2",
-      "purl": "pkg:composer/nesbot/carbon@3.14.2"
+      "version": "3.15.2",
+      "purl": "pkg:composer/nesbot/carbon@3.15.2"
     },
     {
       "type": "library",
@@ -3035,7 +3035,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:symfony/error-handler@v8.1.8",
+      "bom-ref": "composer:symfony/error-handler@v8.1.15",
       "name": "symfony/error-handler",
       "licenses": [
         {
@@ -3066,8 +3066,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v8.1.8",
-      "purl": "pkg:composer/symfony/error-handler@v8.1.8"
+      "version": "v8.1.15",
+      "purl": "pkg:composer/symfony/error-handler@v8.1.15"
     },
     {
       "type": "library",
@@ -3179,7 +3179,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:symfony/http-foundation@v8.1.11",
+      "bom-ref": "composer:symfony/http-foundation@v8.1.15",
       "name": "symfony/http-foundation",
       "licenses": [
         {
@@ -3210,12 +3210,12 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v8.1.11",
-      "purl": "pkg:composer/symfony/http-foundation@v8.1.11"
+      "version": "v8.1.15",
+      "purl": "pkg:composer/symfony/http-foundation@v8.1.15"
     },
     {
       "type": "library",
-      "bom-ref": "composer:symfony/http-kernel@v8.1.11",
+      "bom-ref": "composer:symfony/http-kernel@v8.1.15",
       "name": "symfony/http-kernel",
       "licenses": [
         {
@@ -3246,12 +3246,12 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v8.1.11",
-      "purl": "pkg:composer/symfony/http-kernel@v8.1.11"
+      "version": "v8.1.15",
+      "purl": "pkg:composer/symfony/http-kernel@v8.1.15"
     },
     {
       "type": "library",
-      "bom-ref": "composer:symfony/mailer@v8.1.7",
+      "bom-ref": "composer:symfony/mailer@v8.1.15",
       "name": "symfony/mailer",
       "licenses": [
         {
@@ -3282,12 +3282,12 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v8.1.7",
-      "purl": "pkg:composer/symfony/mailer@v8.1.7"
+      "version": "v8.1.15",
+      "purl": "pkg:composer/symfony/mailer@v8.1.15"
     },
     {
       "type": "library",
-      "bom-ref": "composer:symfony/mime@v8.1.10",
+      "bom-ref": "composer:symfony/mime@v8.1.15",
       "name": "symfony/mime",
       "licenses": [
         {
@@ -3318,8 +3318,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v8.1.10",
-      "purl": "pkg:composer/symfony/mime@v8.1.10"
+      "version": "v8.1.15",
+      "purl": "pkg:composer/symfony/mime@v8.1.15"
     },
     {
       "type": "library",
@@ -3683,6 +3683,42 @@
     },
     {
       "type": "library",
+      "bom-ref": "composer:symfony/polyfill-time@v1.42.0",
+      "name": "symfony/polyfill-time",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/cms/composer.lock"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "false"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        }
+      ],
+      "version": "v1.42.0",
+      "purl": "pkg:composer/symfony/polyfill-time@v1.42.0"
+    },
+    {
+      "type": "library",
       "bom-ref": "composer:symfony/polyfill-uuid@v1.43.0",
       "name": "symfony/polyfill-uuid",
       "licenses": [
@@ -3755,7 +3791,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:symfony/psr-http-message-bridge@v8.1.9",
+      "bom-ref": "composer:symfony/psr-http-message-bridge@v8.1.15",
       "name": "symfony/psr-http-message-bridge",
       "licenses": [
         {
@@ -3786,12 +3822,12 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v8.1.9",
-      "purl": "pkg:composer/symfony/psr-http-message-bridge@v8.1.9"
+      "version": "v8.1.15",
+      "purl": "pkg:composer/symfony/psr-http-message-bridge@v8.1.15"
     },
     {
       "type": "library",
-      "bom-ref": "composer:symfony/routing@v8.1.11",
+      "bom-ref": "composer:symfony/routing@v8.1.15",
       "name": "symfony/routing",
       "licenses": [
         {
@@ -3822,8 +3858,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v8.1.11",
-      "purl": "pkg:composer/symfony/routing@v8.1.11"
+      "version": "v8.1.15",
+      "purl": "pkg:composer/symfony/routing@v8.1.15"
     },
     {
       "type": "library",
@@ -4115,7 +4151,7 @@
     },
     {
       "type": "library",
-      "bom-ref": "composer:vlucas/phpdotenv@v5.7.0",
+      "bom-ref": "composer:vlucas/phpdotenv@v5.8.1",
       "name": "vlucas/phpdotenv",
       "licenses": [
         {
@@ -4146,8 +4182,8 @@
           "value": "PERMISSIVE_NOTICE_CHECK"
         }
       ],
-      "version": "v5.7.0",
-      "purl": "pkg:composer/vlucas/phpdotenv@v5.7.0"
+      "version": "v5.8.1",
+      "purl": "pkg:composer/vlucas/phpdotenv@v5.8.1"
     },
     {
       "type": "library",
@@ -5804,8 +5840,8 @@
           "value": "node_modules/@img/sharp-darwin-arm64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-darwin-arm64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-darwin-arm64@0.35.6"
     },
     {
       "type": "library",
@@ -5852,8 +5888,8 @@
           "value": "node_modules/@img/sharp-darwin-x64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-darwin-x64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-darwin-x64@0.35.6"
     },
     {
       "type": "library",
@@ -5896,8 +5932,8 @@
           "value": "node_modules/@img/sharp-freebsd-wasm32"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-freebsd-wasm32@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-freebsd-wasm32@0.35.6"
     },
     {
       "type": "library",
@@ -5944,8 +5980,8 @@
           "value": "node_modules/@img/sharp-libvips-darwin-arm64"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-darwin-arm64@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-darwin-arm64@1.3.5"
     },
     {
       "type": "library",
@@ -5992,8 +6028,8 @@
           "value": "node_modules/@img/sharp-libvips-darwin-x64"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-darwin-x64@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-darwin-x64@1.3.5"
     },
     {
       "type": "library",
@@ -6044,8 +6080,8 @@
           "value": "node_modules/@img/sharp-libvips-linux-arm"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-linux-arm@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-arm@1.3.5"
     },
     {
       "type": "library",
@@ -6096,8 +6132,8 @@
           "value": "node_modules/@img/sharp-libvips-linux-arm64"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-linux-arm64@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-arm64@1.3.5"
     },
     {
       "type": "library",
@@ -6148,8 +6184,8 @@
           "value": "node_modules/@img/sharp-libvips-linux-ppc64"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-linux-ppc64@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-ppc64@1.3.5"
     },
     {
       "type": "library",
@@ -6200,8 +6236,8 @@
           "value": "node_modules/@img/sharp-libvips-linux-riscv64"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-linux-riscv64@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-riscv64@1.3.5"
     },
     {
       "type": "library",
@@ -6252,8 +6288,8 @@
           "value": "node_modules/@img/sharp-libvips-linux-s390x"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-linux-s390x@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-s390x@1.3.5"
     },
     {
       "type": "library",
@@ -6304,8 +6340,8 @@
           "value": "node_modules/@img/sharp-libvips-linux-x64"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-linux-x64@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-linux-x64@1.3.5"
     },
     {
       "type": "library",
@@ -6356,8 +6392,8 @@
           "value": "node_modules/@img/sharp-libvips-linuxmusl-arm64"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-linuxmusl-arm64@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-linuxmusl-arm64@1.3.5"
     },
     {
       "type": "library",
@@ -6408,8 +6444,8 @@
           "value": "node_modules/@img/sharp-libvips-linuxmusl-x64"
         }
       ],
-      "version": "1.3.4",
-      "purl": "pkg:npm/%40img/sharp-libvips-linuxmusl-x64@1.3.4"
+      "version": "1.3.5",
+      "purl": "pkg:npm/%40img/sharp-libvips-linuxmusl-x64@1.3.5"
     },
     {
       "type": "library",
@@ -6460,8 +6496,8 @@
           "value": "node_modules/@img/sharp-linux-arm"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-linux-arm@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-linux-arm@0.35.6"
     },
     {
       "type": "library",
@@ -6512,8 +6548,8 @@
           "value": "node_modules/@img/sharp-linux-arm64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-linux-arm64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-linux-arm64@0.35.6"
     },
     {
       "type": "library",
@@ -6564,8 +6600,8 @@
           "value": "node_modules/@img/sharp-linux-ppc64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-linux-ppc64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-linux-ppc64@0.35.6"
     },
     {
       "type": "library",
@@ -6616,8 +6652,8 @@
           "value": "node_modules/@img/sharp-linux-riscv64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-linux-riscv64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-linux-riscv64@0.35.6"
     },
     {
       "type": "library",
@@ -6668,8 +6704,8 @@
           "value": "node_modules/@img/sharp-linux-s390x"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-linux-s390x@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-linux-s390x@0.35.6"
     },
     {
       "type": "library",
@@ -6720,8 +6756,8 @@
           "value": "node_modules/@img/sharp-linux-x64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-linux-x64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-linux-x64@0.35.6"
     },
     {
       "type": "library",
@@ -6772,8 +6808,8 @@
           "value": "node_modules/@img/sharp-linuxmusl-arm64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-linuxmusl-arm64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-linuxmusl-arm64@0.35.6"
     },
     {
       "type": "library",
@@ -6824,8 +6860,8 @@
           "value": "node_modules/@img/sharp-linuxmusl-x64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-linuxmusl-x64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-linuxmusl-x64@0.35.6"
     },
     {
       "type": "library",
@@ -6864,8 +6900,8 @@
           "value": "node_modules/@img/sharp-wasm32"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-wasm32@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-wasm32@0.35.6"
     },
     {
       "type": "library",
@@ -6908,8 +6944,8 @@
           "value": "node_modules/@img/sharp-webcontainers-wasm32"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-webcontainers-wasm32@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-webcontainers-wasm32@0.35.6"
     },
     {
       "type": "library",
@@ -6956,8 +6992,8 @@
           "value": "node_modules/@img/sharp-win32-arm64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-win32-arm64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-win32-arm64@0.35.6"
     },
     {
       "type": "library",
@@ -7004,8 +7040,8 @@
           "value": "node_modules/@img/sharp-win32-ia32"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-win32-ia32@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-win32-ia32@0.35.6"
     },
     {
       "type": "library",
@@ -7052,8 +7088,48 @@
           "value": "node_modules/@img/sharp-win32-x64"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/%40img/sharp-win32-x64@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/%40img/sharp-win32-x64@0.35.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@isaacs/nonrecursive-glob-match",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "licenses": [
+        {
+          "license": {
+            "name": "BlueOak-1.0.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "development"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "false"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "NON_STANDARD_OR_MANUAL_REVIEW"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@isaacs/nonrecursive-glob-match"
+        }
+      ],
+      "version": "1.1.11",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.11"
     },
     {
       "type": "library",
@@ -7332,8 +7408,8 @@
           "value": "node_modules/@next/env"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/env@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/env@16.5.3"
     },
     {
       "type": "library",
@@ -7372,8 +7448,8 @@
           "value": "node_modules/@next/eslint-plugin-next"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/eslint-plugin-next@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/eslint-plugin-next@16.5.3"
     },
     {
       "type": "library",
@@ -7457,6 +7533,586 @@
     },
     {
       "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization",
+      "name": "@next/safe-image-optimization",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "false"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-darwin-arm64",
+      "name": "@next/safe-image-optimization-darwin-arm64",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "arm64"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "darwin"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-darwin-arm64"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-darwin-arm64@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-darwin-x64",
+      "name": "@next/safe-image-optimization-darwin-x64",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "x64"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "darwin"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-darwin-x64"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-darwin-x64@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-freebsd-wasm",
+      "name": "@next/safe-image-optimization-freebsd-wasm",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "freebsd"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-freebsd-wasm"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-freebsd-wasm@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-linux-arm64-gnu",
+      "name": "@next/safe-image-optimization-linux-arm64-gnu",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "arm64"
+        },
+        {
+          "name": "musbread:platform-libc",
+          "value": "glibc"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "linux"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-linux-arm64-gnu"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-linux-arm64-gnu@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-linux-arm64-musl",
+      "name": "@next/safe-image-optimization-linux-arm64-musl",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "arm64"
+        },
+        {
+          "name": "musbread:platform-libc",
+          "value": "musl"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "linux"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-linux-arm64-musl"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-linux-arm64-musl@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-linux-riscv64-gnu",
+      "name": "@next/safe-image-optimization-linux-riscv64-gnu",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "riscv64"
+        },
+        {
+          "name": "musbread:platform-libc",
+          "value": "glibc"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "linux"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-linux-riscv64-gnu"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-linux-riscv64-gnu@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-linux-x64-gnu",
+      "name": "@next/safe-image-optimization-linux-x64-gnu",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "x64"
+        },
+        {
+          "name": "musbread:platform-libc",
+          "value": "glibc"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "linux"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-linux-x64-gnu"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-linux-x64-gnu@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-linux-x64-musl",
+      "name": "@next/safe-image-optimization-linux-x64-musl",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "x64"
+        },
+        {
+          "name": "musbread:platform-libc",
+          "value": "musl"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "linux"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-linux-x64-musl"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-linux-x64-musl@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-webcontainers-wasm",
+      "name": "@next/safe-image-optimization-webcontainers-wasm",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "wasm32"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-webcontainers-wasm"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-webcontainers-wasm@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-win32-arm64-msvc",
+      "name": "@next/safe-image-optimization-win32-arm64-msvc",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "arm64"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "win32"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-win32-arm64-msvc"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-win32-arm64-msvc@0.0.5"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/@next/safe-image-optimization-win32-x64-msvc",
+      "name": "@next/safe-image-optimization-win32-x64-msvc",
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "true"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:platform-cpu",
+          "value": "x64"
+        },
+        {
+          "name": "musbread:platform-os",
+          "value": "win32"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/@next/safe-image-optimization-win32-x64-msvc"
+        }
+      ],
+      "version": "0.0.5",
+      "purl": "pkg:npm/%40next/safe-image-optimization-win32-x64-msvc@0.0.5"
+    },
+    {
+      "type": "library",
       "bom-ref": "npm:node_modules/@next/swc-darwin-arm64",
       "name": "@next/swc-darwin-arm64",
       "licenses": [
@@ -7500,8 +8156,8 @@
           "value": "node_modules/@next/swc-darwin-arm64"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/swc-darwin-arm64@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/swc-darwin-arm64@16.5.3"
     },
     {
       "type": "library",
@@ -7548,8 +8204,8 @@
           "value": "node_modules/@next/swc-darwin-x64"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/swc-darwin-x64@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/swc-darwin-x64@16.5.3"
     },
     {
       "type": "library",
@@ -7600,8 +8256,8 @@
           "value": "node_modules/@next/swc-linux-arm64-gnu"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/swc-linux-arm64-gnu@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/swc-linux-arm64-gnu@16.5.3"
     },
     {
       "type": "library",
@@ -7652,8 +8308,8 @@
           "value": "node_modules/@next/swc-linux-arm64-musl"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/swc-linux-arm64-musl@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/swc-linux-arm64-musl@16.5.3"
     },
     {
       "type": "library",
@@ -7704,8 +8360,8 @@
           "value": "node_modules/@next/swc-linux-x64-gnu"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/swc-linux-x64-gnu@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/swc-linux-x64-gnu@16.5.3"
     },
     {
       "type": "library",
@@ -7756,8 +8412,8 @@
           "value": "node_modules/@next/swc-linux-x64-musl"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/swc-linux-x64-musl@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/swc-linux-x64-musl@16.5.3"
     },
     {
       "type": "library",
@@ -7804,8 +8460,8 @@
           "value": "node_modules/@next/swc-win32-arm64-msvc"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/swc-win32-arm64-msvc@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/swc-win32-arm64-msvc@16.5.3"
     },
     {
       "type": "library",
@@ -7852,8 +8508,8 @@
           "value": "node_modules/@next/swc-win32-x64-msvc"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/%40next/swc-win32-x64-msvc@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/%40next/swc-win32-x64-msvc@16.5.3"
     },
     {
       "type": "library",
@@ -8812,8 +9468,8 @@
           "value": "node_modules/@swc/helpers"
         }
       ],
-      "version": "0.5.23",
-      "purl": "pkg:npm/%40swc/helpers@0.5.23"
+      "version": "0.5.24",
+      "purl": "pkg:npm/%40swc/helpers@0.5.24"
     },
     {
       "type": "library",
@@ -9172,8 +9828,8 @@
           "value": "node_modules/@typescript-eslint/eslint-plugin"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/eslint-plugin@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/eslint-plugin@8.77.0"
     },
     {
       "type": "library",
@@ -9212,8 +9868,8 @@
           "value": "node_modules/@typescript-eslint/eslint-plugin/node_modules/ignore"
         }
       ],
-      "version": "7.0.12",
-      "purl": "pkg:npm/ignore@7.0.12"
+      "version": "7.0.18",
+      "purl": "pkg:npm/ignore@7.0.18"
     },
     {
       "type": "library",
@@ -9252,8 +9908,8 @@
           "value": "node_modules/@typescript-eslint/parser"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/parser@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/parser@8.77.0"
     },
     {
       "type": "library",
@@ -9292,8 +9948,8 @@
           "value": "node_modules/@typescript-eslint/project-service"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/project-service@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/project-service@8.77.0"
     },
     {
       "type": "library",
@@ -9332,8 +9988,8 @@
           "value": "node_modules/@typescript-eslint/scope-manager"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/scope-manager@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/scope-manager@8.77.0"
     },
     {
       "type": "library",
@@ -9372,8 +10028,8 @@
           "value": "node_modules/@typescript-eslint/tsconfig-utils"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.77.0"
     },
     {
       "type": "library",
@@ -9412,8 +10068,8 @@
           "value": "node_modules/@typescript-eslint/type-utils"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/type-utils@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/type-utils@8.77.0"
     },
     {
       "type": "library",
@@ -9452,8 +10108,8 @@
           "value": "node_modules/@typescript-eslint/types"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/types@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/types@8.77.0"
     },
     {
       "type": "library",
@@ -9492,8 +10148,8 @@
           "value": "node_modules/@typescript-eslint/typescript-estree"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/typescript-estree@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/typescript-estree@8.77.0"
     },
     {
       "type": "library",
@@ -9572,8 +10228,8 @@
           "value": "node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion"
         }
       ],
-      "version": "5.0.12",
-      "purl": "pkg:npm/brace-expansion@5.0.12"
+      "version": "5.1.6",
+      "purl": "pkg:npm/brace-expansion@5.1.6"
     },
     {
       "type": "library",
@@ -9612,8 +10268,8 @@
           "value": "node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch"
         }
       ],
-      "version": "10.2.6",
-      "purl": "pkg:npm/minimatch@10.2.6"
+      "version": "11.0.23",
+      "purl": "pkg:npm/minimatch@11.0.23"
     },
     {
       "type": "library",
@@ -9652,8 +10308,8 @@
           "value": "node_modules/@typescript-eslint/typescript-estree/node_modules/semver"
         }
       ],
-      "version": "7.8.5",
-      "purl": "pkg:npm/semver@7.8.5"
+      "version": "7.8.6",
+      "purl": "pkg:npm/semver@7.8.6"
     },
     {
       "type": "library",
@@ -9692,8 +10348,8 @@
           "value": "node_modules/@typescript-eslint/utils"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/utils@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/utils@8.77.0"
     },
     {
       "type": "library",
@@ -9732,8 +10388,8 @@
           "value": "node_modules/@typescript-eslint/visitor-keys"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/%40typescript-eslint/visitor-keys@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/%40typescript-eslint/visitor-keys@8.77.0"
     },
     {
       "type": "library",
@@ -12384,8 +13040,8 @@
           "value": "node_modules/cross-spawn"
         }
       ],
-      "version": "7.0.6",
-      "purl": "pkg:npm/cross-spawn@7.0.6"
+      "version": "7.1.2",
+      "purl": "pkg:npm/cross-spawn@7.1.2"
     },
     {
       "type": "library",
@@ -12904,8 +13560,48 @@
           "value": "node_modules/dom-serializer"
         }
       ],
-      "version": "3.1.1",
-      "purl": "pkg:npm/dom-serializer@3.1.1"
+      "version": "3.2.0",
+      "purl": "pkg:npm/dom-serializer@3.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "npm:node_modules/dom-serializer/node_modules/entities",
+      "name": "entities",
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-2-Clause"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "musbread:source-lockfile",
+          "value": "apps/web/package-lock.json"
+        },
+        {
+          "name": "musbread:dependency-scope",
+          "value": "production_or_optional"
+        },
+        {
+          "name": "musbread:direct-dependency",
+          "value": "false"
+        },
+        {
+          "name": "musbread:optional-or-platform-specific",
+          "value": "false"
+        },
+        {
+          "name": "musbread:manual-license-risk",
+          "value": "PERMISSIVE_NOTICE_CHECK"
+        },
+        {
+          "name": "musbread:lockfile-path",
+          "value": "node_modules/dom-serializer/node_modules/entities"
+        }
+      ],
+      "version": "9.0.0",
+      "purl": "pkg:npm/entities@9.0.0"
     },
     {
       "type": "library",
@@ -13024,8 +13720,8 @@
           "value": "node_modules/domutils"
         }
       ],
-      "version": "4.0.2",
-      "purl": "pkg:npm/domutils@4.0.2"
+      "version": "4.1.2",
+      "purl": "pkg:npm/domutils@4.1.2"
     },
     {
       "type": "library",
@@ -13704,8 +14400,8 @@
           "value": "node_modules/eslint-config-next"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/eslint-config-next@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/eslint-config-next@16.5.3"
     },
     {
       "type": "library",
@@ -14664,8 +15360,8 @@
           "value": "node_modules/fastq"
         }
       ],
-      "version": "1.20.3",
-      "purl": "pkg:npm/fastq@1.20.3"
+      "version": "1.20.5",
+      "purl": "pkg:npm/fastq@1.20.5"
     },
     {
       "type": "library",
@@ -16264,8 +16960,8 @@
           "value": "node_modules/is-bun-module/node_modules/semver"
         }
       ],
-      "version": "7.8.5",
-      "purl": "pkg:npm/semver@7.8.5"
+      "version": "7.8.6",
+      "purl": "pkg:npm/semver@7.8.6"
     },
     {
       "type": "library",
@@ -17784,8 +18480,8 @@
           "value": "node_modules/launder"
         }
       ],
-      "version": "1.7.2",
-      "purl": "pkg:npm/launder@1.7.2"
+      "version": "1.7.3",
+      "purl": "pkg:npm/launder@1.7.3"
     },
     {
       "type": "library",
@@ -18384,8 +19080,8 @@
           "value": "node_modules/next"
         }
       ],
-      "version": "16.4.1",
-      "purl": "pkg:npm/next@16.4.1"
+      "version": "16.5.3",
+      "purl": "pkg:npm/next@16.5.3"
     },
     {
       "type": "library",
@@ -19026,46 +19722,6 @@
       ],
       "version": "1.0.1",
       "purl": "pkg:npm/parent-module@1.0.1"
-    },
-    {
-      "type": "library",
-      "bom-ref": "npm:node_modules/parse-srcset",
-      "name": "parse-srcset",
-      "licenses": [
-        {
-          "license": {
-            "name": "MIT"
-          }
-        }
-      ],
-      "properties": [
-        {
-          "name": "musbread:source-lockfile",
-          "value": "apps/web/package-lock.json"
-        },
-        {
-          "name": "musbread:dependency-scope",
-          "value": "production_or_optional"
-        },
-        {
-          "name": "musbread:direct-dependency",
-          "value": "false"
-        },
-        {
-          "name": "musbread:optional-or-platform-specific",
-          "value": "false"
-        },
-        {
-          "name": "musbread:manual-license-risk",
-          "value": "PERMISSIVE_NOTICE_CHECK"
-        },
-        {
-          "name": "musbread:lockfile-path",
-          "value": "node_modules/parse-srcset"
-        }
-      ],
-      "version": "1.0.2",
-      "purl": "pkg:npm/parse-srcset@1.0.2"
     },
     {
       "type": "library",
@@ -20184,8 +20840,8 @@
           "value": "node_modules/sanitize-html"
         }
       ],
-      "version": "2.18.1",
-      "purl": "pkg:npm/sanitize-html@2.18.1"
+      "version": "2.19.0",
+      "purl": "pkg:npm/sanitize-html@2.19.0"
     },
     {
       "type": "library",
@@ -20344,8 +21000,8 @@
           "value": "node_modules/semver"
         }
       ],
-      "version": "6.3.1",
-      "purl": "pkg:npm/semver@6.3.1"
+      "version": "6.3.2",
+      "purl": "pkg:npm/semver@6.3.2"
     },
     {
       "type": "library",
@@ -20504,8 +21160,8 @@
           "value": "node_modules/sharp"
         }
       ],
-      "version": "0.35.5",
-      "purl": "pkg:npm/sharp@0.35.5"
+      "version": "0.35.6",
+      "purl": "pkg:npm/sharp@0.35.6"
     },
     {
       "type": "library",
@@ -20544,8 +21200,8 @@
           "value": "node_modules/sharp/node_modules/semver"
         }
       ],
-      "version": "7.8.5",
-      "purl": "pkg:npm/semver@7.8.5"
+      "version": "7.8.6",
+      "purl": "pkg:npm/semver@7.8.6"
     },
     {
       "type": "library",
@@ -21653,7 +22309,7 @@
         },
         {
           "name": "musbread:optional-or-platform-specific",
-          "value": "false"
+          "value": "true"
         },
         {
           "name": "musbread:manual-license-risk",
@@ -21944,8 +22600,8 @@
           "value": "node_modules/typescript-eslint"
         }
       ],
-      "version": "8.71.2",
-      "purl": "pkg:npm/typescript-eslint@8.71.2"
+      "version": "8.77.0",
+      "purl": "pkg:npm/typescript-eslint@8.77.0"
     },
     {
       "type": "library",
@@ -22708,7 +23364,7 @@
     {
       "ref": "composer:fruitcake/php-cors@v1.4.0",
       "dependsOn": [
-        "composer:symfony/http-foundation@v8.1.11"
+        "composer:symfony/http-foundation@v8.1.15"
       ]
     },
     {
@@ -22718,25 +23374,29 @@
       ]
     },
     {
-      "ref": "composer:guzzlehttp/guzzle@8.2.0",
+      "ref": "composer:guzzlehttp/guzzle@8.8.1",
       "dependsOn": [
-        "composer:guzzlehttp/promises@3.0.2",
-        "composer:guzzlehttp/psr7@3.1.0",
+        "composer:guzzlehttp/promises@3.2.0",
+        "composer:guzzlehttp/psr7@3.7.0",
         "composer:psr/http-client@1.0.3",
         "composer:psr/http-factory@1.1.0",
+        "composer:symfony/deprecation-contracts@v3.7.1",
         "composer:symfony/polyfill-php80@v1.43.0",
         "composer:symfony/polyfill-php82@v1.43.0"
       ]
     },
     {
-      "ref": "composer:guzzlehttp/promises@3.0.2",
-      "dependsOn": []
+      "ref": "composer:guzzlehttp/promises@3.2.0",
+      "dependsOn": [
+        "composer:symfony/deprecation-contracts@v3.7.1"
+      ]
     },
     {
-      "ref": "composer:guzzlehttp/psr7@3.1.0",
+      "ref": "composer:guzzlehttp/psr7@3.7.0",
       "dependsOn": [
         "composer:psr/http-factory@1.1.0",
         "composer:psr/http-message@2.0",
+        "composer:symfony/deprecation-contracts@v3.7.1",
         "composer:symfony/polyfill-php80@v1.43.0",
         "composer:symfony/polyfill-php82@v1.43.0"
       ]
@@ -22758,25 +23418,25 @@
       "dependsOn": []
     },
     {
-      "ref": "composer:laravel/framework@v13.43.0",
+      "ref": "composer:laravel/framework@v13.46.0",
       "dependsOn": [
         "composer:brick/math@1.0.0",
         "composer:doctrine/inflector@2.1.0",
         "composer:dragonmantank/cron-expression@v3.6.0",
         "composer:egulias/email-validator@4.0.4",
         "composer:fruitcake/php-cors@v1.4.0",
-        "composer:guzzlehttp/guzzle@8.2.0",
-        "composer:guzzlehttp/promises@3.0.2",
-        "composer:guzzlehttp/psr7@3.1.0",
+        "composer:guzzlehttp/guzzle@8.8.1",
+        "composer:guzzlehttp/promises@3.2.0",
+        "composer:guzzlehttp/psr7@3.7.0",
         "composer:guzzlehttp/uri-template@v2.0.1",
         "composer:laravel/prompts@v0.3.26",
         "composer:laravel/serializable-closure@v2.1.0",
-        "composer:league/commonmark@2.10.3",
+        "composer:league/commonmark@2.11.1",
         "composer:league/flysystem-local@3.35.3",
         "composer:league/flysystem@3.36.0",
         "composer:league/uri@7.8.1",
         "composer:monolog/monolog@3.12.1",
-        "composer:nesbot/carbon@3.14.2",
+        "composer:nesbot/carbon@3.15.2",
         "composer:nunomaduro/termwind@v2.4.0",
         "composer:psr/container@2.0.2",
         "composer:psr/http-message@2.0",
@@ -22784,30 +23444,30 @@
         "composer:psr/simple-cache@3.0.0",
         "composer:ramsey/uuid@4.9.4",
         "composer:symfony/console@v8.1.9",
-        "composer:symfony/error-handler@v8.1.8",
+        "composer:symfony/error-handler@v8.1.15",
         "composer:symfony/finder@v8.1.8",
-        "composer:symfony/http-foundation@v8.1.11",
-        "composer:symfony/http-kernel@v8.1.11",
-        "composer:symfony/mailer@v8.1.7",
-        "composer:symfony/mime@v8.1.10",
+        "composer:symfony/http-foundation@v8.1.15",
+        "composer:symfony/http-kernel@v8.1.15",
+        "composer:symfony/mailer@v8.1.15",
+        "composer:symfony/mime@v8.1.15",
         "composer:symfony/polyfill-ctype@v1.37.0",
         "composer:symfony/polyfill-mbstring@v1.43.3",
         "composer:symfony/polyfill-php84@v1.43.0",
         "composer:symfony/polyfill-php85@v1.43.0",
         "composer:symfony/polyfill-php86@v1.43.0",
         "composer:symfony/process@v8.1.9",
-        "composer:symfony/routing@v8.1.11",
+        "composer:symfony/routing@v8.1.15",
         "composer:symfony/uid@v8.1.9",
         "composer:symfony/var-dumper@v8.1.9",
         "composer:tijsverkoyen/css-to-inline-styles@v2.4.0",
-        "composer:vlucas/phpdotenv@v5.7.0",
+        "composer:vlucas/phpdotenv@v5.8.1",
         "composer:voku/portable-ascii@2.1.1"
       ]
     },
     {
       "ref": "composer:laravel/pail@v1.2.7",
       "dependsOn": [
-        "composer:laravel/framework@v13.43.0",
+        "composer:laravel/framework@v13.46.0",
         "composer:nunomaduro/termwind@v2.4.0",
         "composer:symfony/console@v8.1.9",
         "composer:symfony/polyfill-mbstring@v1.43.3"
@@ -22820,7 +23480,7 @@
       ]
     },
     {
-      "ref": "composer:laravel/pint@v1.32.1",
+      "ref": "composer:laravel/pint@v1.32.2",
       "dependsOn": [
         "composer:symfony/polyfill-mbstring@v1.43.3"
       ]
@@ -22839,13 +23499,13 @@
     {
       "ref": "composer:laravel/tinker@v3.0.2",
       "dependsOn": [
-        "composer:laravel/framework@v13.43.0",
+        "composer:laravel/framework@v13.46.0",
         "composer:psy/psysh@v0.12.24",
         "composer:symfony/var-dumper@v8.1.9"
       ]
     },
     {
-      "ref": "composer:league/commonmark@2.10.3",
+      "ref": "composer:league/commonmark@2.11.1",
       "dependsOn": [
         "composer:league/config@v1.2.0",
         "composer:psr/event-dispatcher@1.0.0",
@@ -22915,15 +23575,15 @@
     {
       "ref": "composer:moonshine/moonshine@4.19.5",
       "dependsOn": [
-        "composer:laravel/framework@v13.43.0",
+        "composer:laravel/framework@v13.46.0",
         "composer:lee-to/fast-attributes@0.3.0",
         "composer:lee-to/laravel-package-command@0.9.2",
         "composer:nyholm/psr7@1.8.2",
         "composer:psr/container@2.0.2",
         "composer:psr/http-message@2.0",
         "composer:psr/simple-cache@3.0.0",
-        "composer:symfony/http-foundation@v8.1.11",
-        "composer:symfony/psr-http-message-bridge@v8.1.9"
+        "composer:symfony/http-foundation@v8.1.15",
+        "composer:symfony/psr-http-message-bridge@v8.1.15"
       ]
     },
     {
@@ -22931,12 +23591,13 @@
       "dependsOn": []
     },
     {
-      "ref": "composer:nesbot/carbon@3.14.2",
+      "ref": "composer:nesbot/carbon@3.15.2",
       "dependsOn": [
         "composer:carbonphp/carbon-doctrine-types@3.2.1",
         "composer:psr/clock@1.0.0",
         "composer:symfony/clock@v8.1.9",
         "composer:symfony/polyfill-mbstring@v1.43.3",
+        "composer:symfony/polyfill-time@v1.42.0",
         "composer:symfony/translation@v8.1.5"
       ]
     },
@@ -23196,7 +23857,7 @@
       "dependsOn": []
     },
     {
-      "ref": "composer:symfony/error-handler@v8.1.8",
+      "ref": "composer:symfony/error-handler@v8.1.15",
       "dependsOn": [
         "composer:psr/log@3.0.2",
         "composer:symfony/polyfill-php85@v1.43.0",
@@ -23221,36 +23882,36 @@
       "dependsOn": []
     },
     {
-      "ref": "composer:symfony/http-foundation@v8.1.11",
+      "ref": "composer:symfony/http-foundation@v8.1.15",
       "dependsOn": [
         "composer:symfony/deprecation-contracts@v3.7.1",
         "composer:symfony/polyfill-mbstring@v1.43.3"
       ]
     },
     {
-      "ref": "composer:symfony/http-kernel@v8.1.11",
+      "ref": "composer:symfony/http-kernel@v8.1.15",
       "dependsOn": [
         "composer:psr/log@3.0.2",
         "composer:symfony/deprecation-contracts@v3.7.1",
-        "composer:symfony/error-handler@v8.1.8",
+        "composer:symfony/error-handler@v8.1.15",
         "composer:symfony/event-dispatcher@v8.1.5",
-        "composer:symfony/http-foundation@v8.1.11",
+        "composer:symfony/http-foundation@v8.1.15",
         "composer:symfony/polyfill-ctype@v1.37.0"
       ]
     },
     {
-      "ref": "composer:symfony/mailer@v8.1.7",
+      "ref": "composer:symfony/mailer@v8.1.15",
       "dependsOn": [
         "composer:egulias/email-validator@4.0.4",
         "composer:psr/event-dispatcher@1.0.0",
         "composer:psr/log@3.0.2",
         "composer:symfony/event-dispatcher@v8.1.5",
-        "composer:symfony/mime@v8.1.10",
+        "composer:symfony/mime@v8.1.15",
         "composer:symfony/service-contracts@v3.7.3"
       ]
     },
     {
-      "ref": "composer:symfony/mime@v8.1.10",
+      "ref": "composer:symfony/mime@v8.1.15",
       "dependsOn": [
         "composer:symfony/polyfill-intl-idn@v1.43.0",
         "composer:symfony/polyfill-mbstring@v1.43.3"
@@ -23299,6 +23960,10 @@
       "dependsOn": []
     },
     {
+      "ref": "composer:symfony/polyfill-time@v1.42.0",
+      "dependsOn": []
+    },
+    {
       "ref": "composer:symfony/polyfill-uuid@v1.43.0",
       "dependsOn": []
     },
@@ -23307,14 +23972,14 @@
       "dependsOn": []
     },
     {
-      "ref": "composer:symfony/psr-http-message-bridge@v8.1.9",
+      "ref": "composer:symfony/psr-http-message-bridge@v8.1.15",
       "dependsOn": [
         "composer:psr/http-message@2.0",
-        "composer:symfony/http-foundation@v8.1.11"
+        "composer:symfony/http-foundation@v8.1.15"
       ]
     },
     {
-      "ref": "composer:symfony/routing@v8.1.11",
+      "ref": "composer:symfony/routing@v8.1.15",
       "dependsOn": [
         "composer:symfony/deprecation-contracts@v3.7.1"
       ]
@@ -23369,7 +24034,7 @@
       ]
     },
     {
-      "ref": "composer:vlucas/phpdotenv@v5.7.0",
+      "ref": "composer:vlucas/phpdotenv@v5.8.1",
       "dependsOn": [
         "composer:graham-campbell/result-type@v1.2.0",
         "composer:phpoption/phpoption@1.10.0",
@@ -23769,6 +24434,10 @@
       "dependsOn": []
     },
     {
+      "ref": "npm:node_modules/@isaacs/nonrecursive-glob-match",
+      "dependsOn": []
+    },
+    {
       "ref": "npm:node_modules/@jridgewell/gen-mapping",
       "dependsOn": [
         "npm:node_modules/@jridgewell/sourcemap-codec",
@@ -23825,6 +24494,66 @@
     },
     {
       "ref": "npm:node_modules/@next/eslint-plugin-next/node_modules/eslint-visitor-keys",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization",
+      "dependsOn": [
+        "npm:node_modules/@next/safe-image-optimization-darwin-arm64",
+        "npm:node_modules/@next/safe-image-optimization-darwin-x64",
+        "npm:node_modules/@next/safe-image-optimization-freebsd-wasm",
+        "npm:node_modules/@next/safe-image-optimization-linux-arm64-gnu",
+        "npm:node_modules/@next/safe-image-optimization-linux-arm64-musl",
+        "npm:node_modules/@next/safe-image-optimization-linux-riscv64-gnu",
+        "npm:node_modules/@next/safe-image-optimization-linux-x64-gnu",
+        "npm:node_modules/@next/safe-image-optimization-linux-x64-musl",
+        "npm:node_modules/@next/safe-image-optimization-webcontainers-wasm",
+        "npm:node_modules/@next/safe-image-optimization-win32-arm64-msvc",
+        "npm:node_modules/@next/safe-image-optimization-win32-x64-msvc"
+      ]
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-darwin-arm64",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-darwin-x64",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-freebsd-wasm",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-linux-arm64-gnu",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-linux-arm64-musl",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-linux-riscv64-gnu",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-linux-x64-gnu",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-linux-x64-musl",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-webcontainers-wasm",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-win32-arm64-msvc",
+      "dependsOn": []
+    },
+    {
+      "ref": "npm:node_modules/@next/safe-image-optimization-win32-x64-msvc",
       "dependsOn": []
     },
     {
@@ -23966,9 +24695,7 @@
     },
     {
       "ref": "npm:node_modules/@swc/helpers",
-      "dependsOn": [
-        "npm:node_modules/tslib"
-      ]
+      "dependsOn": []
     },
     {
       "ref": "npm:node_modules/@tybys/wasm-util",
@@ -24110,6 +24837,7 @@
     {
       "ref": "npm:node_modules/@typescript-eslint/typescript-estree/node_modules/minimatch",
       "dependsOn": [
+        "npm:node_modules/@isaacs/nonrecursive-glob-match",
         "npm:node_modules/@typescript-eslint/typescript-estree/node_modules/brace-expansion"
       ]
     },
@@ -24555,10 +25283,14 @@
     {
       "ref": "npm:node_modules/dom-serializer",
       "dependsOn": [
+        "npm:node_modules/dom-serializer/node_modules/entities",
         "npm:node_modules/domelementtype",
-        "npm:node_modules/domhandler",
-        "npm:node_modules/entities"
+        "npm:node_modules/domhandler"
       ]
+    },
+    {
+      "ref": "npm:node_modules/dom-serializer/node_modules/entities",
+      "dependsOn": []
     },
     {
       "ref": "npm:node_modules/domelementtype",
@@ -25531,6 +26263,7 @@
       "ref": "npm:node_modules/next",
       "dependsOn": [
         "npm:node_modules/@next/env",
+        "npm:node_modules/@next/safe-image-optimization",
         "npm:node_modules/@next/swc-darwin-arm64",
         "npm:node_modules/@next/swc-darwin-x64",
         "npm:node_modules/@next/swc-linux-arm64-gnu",
@@ -25663,10 +26396,6 @@
       "dependsOn": [
         "npm:node_modules/callsites"
       ]
-    },
-    {
-      "ref": "npm:node_modules/parse-srcset",
-      "dependsOn": []
     },
     {
       "ref": "npm:node_modules/path-exists",
@@ -25834,7 +26563,6 @@
         "npm:node_modules/htmlparser2",
         "npm:node_modules/is-plain-object",
         "npm:node_modules/launder",
-        "npm:node_modules/parse-srcset",
         "npm:node_modules/sanitize-html/node_modules/postcss"
       ]
     },
@@ -26335,10 +27063,10 @@
       "dependsOn": [
         "composer:ezyang/htmlpurifier@v4.19.1",
         "composer:fakerphp/faker@v1.24.1",
-        "composer:laravel/framework@v13.43.0",
+        "composer:laravel/framework@v13.46.0",
         "composer:laravel/pail@v1.2.7",
         "composer:laravel/pao@v1.1.5",
-        "composer:laravel/pint@v1.32.1",
+        "composer:laravel/pint@v1.32.2",
         "composer:laravel/tinker@v3.0.2",
         "composer:mockery/mockery@1.6.15",
         "composer:moonshine/moonshine@4.19.5",
@@ -26369,7 +27097,7 @@
   "properties": [
     {
       "name": "musbread:unresolved_dependency_edges",
-      "value": "4"
+      "value": "7"
     }
   ]
 }
