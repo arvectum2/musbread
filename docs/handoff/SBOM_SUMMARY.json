@@ -1,22 +1,40 @@
 {
   "status": "LOCKFILE_SBOM_NOT_COMPLIANCE_APPROVAL",
-  "total_components": 560,
-  "composer_production": 82,
+  "total_components": 574,
+  "composer_production": 83,
   "composer_development": 33,
-  "npm_all_locked": 440,
+  "npm_all_locked": 453,
   "python_design": 3,
   "bundled_assets": 1,
   "native_build_tools": 1,
   "risk_classification_counts": {
     "FILE_LEVEL_COPYLEFT_REVIEW": 3,
-    "NON_STANDARD_OR_MANUAL_REVIEW": 2,
-    "PERMISSIVE_NOTICE_CHECK": 537,
+    "NON_STANDARD_OR_MANUAL_REVIEW": 3,
+    "PERMISSIVE_NOTICE_CHECK": 550,
     "STRONG_COPYLEFT_OR_DUAL_REVIEW": 2,
     "UNKNOWN_REQUIRES_VERIFICATION": 1,
     "WEAK_COPYLEFT_LGPL": 15
   },
-  "unresolved_lockfile_edges": 4,
+  "unresolved_lockfile_edges": 7,
   "unresolved_edge_examples": [
+    {
+      "from": "npm:node_modules/@next/safe-image-optimization",
+      "target": "@next/safe-image-optimization-wasm32",
+      "kind": "peerDependencies",
+      "class": "optional_or_peer"
+    },
+    {
+      "from": "npm:node_modules/@typescript-eslint/typescript-estree",
+      "target": "@typescript/native",
+      "kind": "peerDependencies",
+      "class": "optional_or_peer"
+    },
+    {
+      "from": "npm:node_modules/@typescript-eslint/typescript-estree",
+      "target": "tsrs",
+      "kind": "peerDependencies",
+      "class": "optional_or_peer"
+    },
     {
       "from": "npm:node_modules/eslint",
       "target": "jiti",
