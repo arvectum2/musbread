@@ -25,7 +25,7 @@
     "preflight:museum": "../../.venv/bin/python ../../scripts/preflight_museum_release.py"
   },
   "dependencies": {
-    "next": "16.4.1",
+    "next": "16.5.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "sanitize-html": "^2.18.1"
@@ -38,7 +38,7 @@
     "@types/react-dom": "^19",
     "@types/sanitize-html": "^2.16.2",
     "eslint": "^9",
-    "eslint-config-next": "16.4.1",
+    "eslint-config-next": "16.5.3",
     "sass": "1.105.1",
     "typescript": "^5"
   }

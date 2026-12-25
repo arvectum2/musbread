@@ -5,12 +5,12 @@
 | Component | Locked version | Declared license | Evidence | Delivery review |
 |---|---|---|---|---|
 | ezyang/htmlpurifier | v4.19.1 | LGPL-2.1-or-later | apps/cms/composer.lock | REQUIRED |
-| laravel/framework | v13.43.0 | MIT | apps/cms/composer.lock | NOTICE_AND_COMPLIANCE_REQUIRED |
+| laravel/framework | v13.46.0 | MIT | apps/cms/composer.lock | NOTICE_AND_COMPLIANCE_REQUIRED |
 | moonshine/moonshine | 4.19.5 | MIT | apps/cms/composer.lock | NOTICE_AND_COMPLIANCE_REQUIRED |
-| next | 16.4.1 | MIT | apps/web/package-lock.json | NOTICE_AND_COMPLIANCE_REQUIRED |
+| next | 16.5.3 | MIT | apps/web/package-lock.json | NOTICE_AND_COMPLIANCE_REQUIRED |
 | react | 19.3.0 | MIT | apps/web/package-lock.json | NOTICE_AND_COMPLIANCE_REQUIRED |
 | react-dom | 19.3.0 | MIT | apps/web/package-lock.json | NOTICE_AND_COMPLIANCE_REQUIRED |
-| sanitize-html | 2.18.1 | MIT | apps/web/package-lock.json | NOTICE_AND_COMPLIANCE_REQUIRED |
+| sanitize-html | 2.19.0 | MIT | apps/web/package-lock.json | NOTICE_AND_COMPLIANCE_REQUIRED |
 | python-pptx | 1.0.2 | MIT | Installed python-pptx dist metadata on Mac mini; version pinned in requirements | VERIFY_EXACT_LICENSE_AND_NOTICES |
 | pypdf | 5.6.1 | BSD family (classifier, exact version needs manual legal confirmation) | Installed pypdf dist metadata on Mac mini; version pinned in requirements | VERIFY_EXACT_LICENSE_AND_NOTICES |
 | lxml | 6.1.3 | BSD-3-Clause (native libxml2/libxslt license review required) | Installed lxml dist metadata on Mac mini; native linked libraries and notice obligations not cleared | VERIFY_EXACT_LICENSE_AND_NOTICES |

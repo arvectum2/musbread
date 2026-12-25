@@ -20,7 +20,7 @@
     {
       "name": "laravel/framework",
       "ecosystem": "composer",
-      "version": "v13.43.0",
+      "version": "v13.46.0",
       "declared_licenses": [
         "MIT"
       ],
@@ -44,7 +44,7 @@
     {
       "name": "next",
       "ecosystem": "npm",
-      "version": "16.4.1",
+      "version": "16.5.3",
       "declared_licenses": [
         "MIT"
       ],
@@ -80,7 +80,7 @@
     {
       "name": "sanitize-html",
       "ecosystem": "npm",
-      "version": "2.18.1",
+      "version": "2.19.0",
       "declared_licenses": [
         "MIT"
       ],
