@@ -62,7 +62,7 @@ final class MuseumEntryFormPage extends FormPage
                 // textual alternative in the dedicated Video resource.
 
                 Select::make('Статус', 'status')
-                    ->options(['draft' => 'Черновик', 'published' => 'Опубликовано'])
+                    ->options(['draft' => 'Черновик / снять с публикации', 'published' => 'Опубликовать на сайте после сборки'])
                     ->default('draft')->required(),
                 Date::make('Публиковать с (дата и время)', 'published_at')->withTime()->nullable(),
                 Date::make('Снять с публикации (дата и время)', 'unpublish_at')->withTime()->nullable(),

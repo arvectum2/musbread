@@ -104,7 +104,9 @@ final class MuseumPublicationExpiryTest extends TestCase
         $this->assertSame([], $this->snapshot()['entries']);
         $this->assertFalse(MuseumEvent::query()->public()->whereKey($event->id)->exists());
         $this->setClock('2026-10-16 12:30:00');
-        $this->assertSame(['scheduled-window'], array_column($this->snapshot()['entries'], 'slug'));
+        $snapshot = $this->snapshot();
+        $this->assertSame(['scheduled-window'], array_column($snapshot['entries'], 'slug'));
+        $this->assertSame($entry->fresh()->published_at->toISOString(), $snapshot['entries'][0]['published_at']);
         $this->assertTrue(MuseumEvent::query()->public()->whereKey($event->id)->exists());
         $this->setClock('2026-10-16 15:00:00');
         $this->assertSame([], $this->snapshot()['entries']);

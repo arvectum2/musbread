@@ -423,6 +423,32 @@ final class MuseumExportContentVerifierTest extends TestCase
         $this->assertNull($run->fresh()->content_proof_count);
     }
 
+    public function test_news_publication_instant_is_bound_to_approved_source(): void
+    {
+        $data = json_decode(file_get_contents($this->snapshot()), true, flags: JSON_THROW_ON_ERROR);
+        $this->assertSame($this->entry->fresh()->published_at->toISOString(), $data['entries'][0]['published_at']);
+        $this->check($this->publicationRun());
+        $this->assertDatabaseCount('museum_export_content_proofs', 1);
+    }
+
+    public function test_missing_or_changed_news_publication_instant_is_rejected(): void
+    {
+        foreach ([null, 'not-an-instant', '2026-12-31T00:00:00Z'] as $replacement) {
+            $this->reexport();
+            $this->changePayload(static function (&$data) use ($replacement): void {
+                if ($replacement === null) unset($data['entries'][0]['published_at']);
+                else $data['entries'][0]['published_at'] = $replacement;
+            });
+            try {
+                $this->check($this->publicationRun());
+                $this->fail('Invalid publication instant accepted');
+            } catch (\RuntimeException $e) {
+                $this->assertStringContainsString('published_at', $e->getMessage());
+            }
+            $this->assertDatabaseCount('museum_export_content_proofs', 0);
+        }
+    }
+
     public function test_manifest_hash_or_bytes_mismatch_fails_closed(): void
     {
         $manifest = json_decode(file_get_contents($this->manifest()),true);

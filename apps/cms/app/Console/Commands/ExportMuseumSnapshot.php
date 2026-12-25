@@ -225,6 +225,7 @@ class ExportMuseumSnapshot extends Command
                     'seo_title' => $entry->seo_title,
                     'seo_description' => $entry->seo_description,
                     'sort_order' => $entry->sort_order,
+                    ...($entry->type === 'news' ? ['published_at' => $entry->published_at?->toISOString()] : []),
                     'related_entries' => $publicLinks($entry->relatedEntries, $entryById, $entryLink),
                     'related_events' => $publicLinks($entry->linkedEvents, $eventById, $eventLink),
                     'media' => $images,

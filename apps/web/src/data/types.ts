@@ -67,6 +67,7 @@ export interface MuseumEntry {
   seo_title: string | null;
   seo_description: string | null;
   sort_order: number;
+  published_at?: string; // Actual publication instant; absent in older snapshots.
   related_entries?: MuseumRelatedEntry[];
   related_events?: MuseumRelatedEvent[];
   media?: MuseumPublishedImage[];

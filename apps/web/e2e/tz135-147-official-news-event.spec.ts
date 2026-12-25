@@ -1,18 +1,21 @@
 import {expect,test} from "@playwright/test";
+import recent from "../src/data/official-museum-news.json";
+import archive from "../src/data/official-museum-news-archive.json";
 
-test("TZ-135: news list has ten official current museum posts with original link and date",async({page})=>{
+test("TZ-135: unified list preserves recent source news with original link, date and full detail",async({page})=>{
   await page.goto("/news/");
-  const feed=page.getByRole("region",{name:"Последние новости действующего сайта музея"});
-  const cards=feed.locator(".official-museum-program-card");
-  await expect(cards).toHaveCount(10);
-  await expect(cards.first()).toContainText("Ночь искусств");
-  await expect(cards.first()).toContainText("16.10.2026");
+  const feed=page.getByRole("region",{name:"Лента новостей"});
+  const card=feed.locator('article[data-news-slug="noch-iskusstv-v-muzee-hleba"]');
+  await expect(card).toHaveCount(1);
+  await expect(card).toContainText("Ночь искусств");
+  await expect(card).toContainText("16.10.2026");
   await expect(feed).toContainText("События в музее с 12 по 19 октября");
-  await expect(cards.first().locator('a[href="https://muzei-xleb.ru/novosty/2026-10-16/noch-iskusstv-v-muzee-hleba"]')).toHaveCount(1);
-  await cards.first().locator("summary").click();
-  await expect(cards.first()).toContainText("Петербург гостеприимный");
-  await expect(cards.first()).toContainText("3 ноября 2026 г.");
-  await expect(feed.locator("img")).toHaveCount(0);
+  await expect(card.locator('a[href="https://muzei-xleb.ru/novosty/2026-10-16/noch-iskusstv-v-muzee-hleba"]')).toHaveCount(1);
+  await expect(card.locator('img')).toHaveCount(0);
+  await expect(card.locator('a[href="/news/noch-iskusstv-v-muzee-hleba/"]').first()).toHaveCount(1);
+  await page.goto('/news/noch-iskusstv-v-muzee-hleba/');
+  await expect(page.locator('main')).toContainText("Петербург гостеприимный");
+  await expect(page.locator('main')).toContainText("3 ноября 2026 г.");
 });
 
 test("TZ-147: real museum night of arts appears separately from three demo CMS events",async({page})=>{
@@ -43,16 +46,24 @@ test("original news and source-based Night Arts event work on 320px",async({page
   }
 });
 
-test("TZ-135: historical museum news archives remain separate from ten latest posts",async({page})=>{
+test("TZ-135: one chronological feed retains every source article and home shows its first three",async({page})=>{
   await page.goto("/news/");
-  const latest=page.getByRole("region",{name:"Последние новости действующего сайта музея"});
-  const archive=page.getByRole("region",{name:"Исторический архив новостей музея"});
-  await expect(latest.locator(".official-museum-program-card")).toHaveCount(10);
-  await expect(archive.locator(".official-museum-program-card")).toHaveCount(270);
-  await archive.getByText("Показать 270 архивных публикаций").click();
-  await expect(archive.locator(".official-museum-program-card").first()).toContainText("31.08.2026");
-  await expect(archive.locator('a[href="https://muzei-xleb.ru/novosty/2026-08-31/sobytiya-v-muzee-s-31-avgusta-po-7-sentyabrya"]')).toHaveCount(1);
-  await expect(archive.locator("img").first()).toHaveAttribute("src",/^\/media\/museum-source\/[a-f0-9]{64}\.webp$/);
-  await expect(archive.locator("img").first()).toHaveAttribute("loading","lazy");
-  await expect(archive).toContainText("а не действующее расписание");
+  const feed=page.getByRole("region",{name:"Лента новостей"});
+  const cards=feed.locator("article[data-news-slug]");
+  const slugs=await cards.evaluateAll(nodes=>nodes.map(x=>x.getAttribute("data-news-slug")));
+  expect(slugs.length).toBe(new Set(slugs).size);
+  for(const source of [...recent.articles,...archive.articles]) expect(slugs).toContain(source.slug);
+  const dates=await cards.locator('time').evaluateAll(nodes=>nodes.map(x=>x.getAttribute('datetime')||''));
+  expect(dates).toEqual([...dates].sort().reverse());
+  const firstArchived=feed.locator(`article[data-news-slug="${archive.articles[0].slug}"]`);
+  await expect(firstArchived).toContainText("31.08.2026");
+  await expect(firstArchived.locator('a[href="https://muzei-xleb.ru/novosty/2026-08-31/sobytiya-v-muzee-s-31-avgusta-po-7-sentyabrya"]')).toHaveCount(1);
+  const image=feed.locator('.museum-news-pages img').first();
+  await expect(image).toHaveAttribute("src",/^\/media\/museum-source\/[a-f0-9]{64}\.webp$/);
+  await expect(image).toHaveAttribute("loading","lazy");
+  await expect(page.getByText("Другие публикации из CMS",{exact:true})).toHaveCount(0);
+  await page.goto("/");
+  const home=page.getByRole("region",{name:"Лента новостей"});
+  await expect(home.locator('article[data-news-slug]')).toHaveCount(3);
+  expect(await home.locator('article[data-news-slug]').evaluateAll(nodes=>nodes.map(x=>x.getAttribute('data-news-slug')))).toEqual(slugs.slice(0,3));
 });
