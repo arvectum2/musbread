@@ -19,14 +19,20 @@ class MuseumNewsIndexPayloadTests(unittest.TestCase):
         self.assertLess(index.stat().st_size,1_150_000,
                         "Archive index embeds too much duplicated content")
         doc=html.fromstring(index.read_bytes())
-        region=doc.xpath('//section[contains(concat(" ",normalize-space(@class)," ")," museum-news-archive ")]')
+        region=doc.xpath('//section[@aria-label="Лента новостей"]')
         self.assertEqual(len(region),1)
-        cards=region[0].xpath('.//article[contains(concat(" ",normalize-space(@class)," ")," official-museum-program-card ")]')
-        self.assertEqual(len(cards),270)
+        cards=region[0].xpath('.//article[@data-news-slug]')
+        slugs=[card.get('data-news-slug') for card in cards]
+        self.assertEqual(len(slugs),len(set(slugs)))
+        archive=json.loads((DATA/"official-museum-news-archive.json").read_text())["articles"]
+        recent=json.loads((DATA/"official-museum-news.json").read_text())["articles"]
+        self.assertTrue({x["slug"] for x in archive+recent}.issubset(slugs))
         self.assertFalse(region[0].xpath('.//details//div[contains(@class,"rich-text")]'),
                          "All full texts belong to the source-verified article pages")
-        self.assertEqual(len(region[0].xpath('.//a[contains(text(),"Читать полный текст архивной новости")]')),
-                         sum(bool(x.get("html")) for x in json.loads((DATA/"official-museum-news-archive.json").read_text())["articles"]))
+        for item in archive+recent:
+            card=region[0].xpath('.//article[@data-news-slug=$slug]',slug=item["slug"])[0]
+            self.assertTrue(card.xpath('.//a[@href=$href]',href='/news/'+item["slug"]+'/'))
+            self.assertTrue(card.xpath('.//a[@href=$href]',href=item["source_url"]))
 
     def test_every_source_archived_news_has_unchanged_full_original_page(self):
         articles=json.loads((DATA/"official-museum-news-archive.json").read_text())["articles"]

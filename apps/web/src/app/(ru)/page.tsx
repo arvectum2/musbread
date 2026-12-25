@@ -1,6 +1,7 @@
 import MuseumAnchor from "@/components/MuseumAnchor";
 import Link from "@/components/MuseumLink";
 import EventAgenda from "@/components/EventAgenda";
+import OfficialMuseumNews from "@/components/OfficialMuseumNews";
 import VisitorTaskLinks from "@/components/VisitorTaskLinks";
 import { content, events } from "@/data/content";
 import { museumReference } from "@/data/museum-reference";
@@ -33,6 +34,7 @@ export default function Home() {
       </p>}
       <EventAgenda events={events} buildDay={new Date().toISOString().slice(0, 10)} variant="featured" />
     </section>
+    <div className="section home-latest-news"><OfficialMuseumNews limit={3}/></div>
     <section className="section visit-info">
       <div className="section-title-row"><div><span className="eyebrow">ПОСЕЩЕНИЕ МУЗЕЯ</span><h2>Спланировать визит</h2></div></div>
       <p><strong>Адрес:</strong> {visitorContacts.address} · метро «{visitorContacts.metro}».</p>

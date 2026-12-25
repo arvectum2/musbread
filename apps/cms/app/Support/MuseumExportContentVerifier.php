@@ -225,7 +225,7 @@ final class MuseumExportContentVerifier
             'entry' => ['type','slug','title','h1','parent_slug','section_slug',
                 'excerpt','body','seo_title','seo_description','sort_order',
                 'related_entries','related_events','media','videos',
-                'documents','translations'],
+                'documents','translations', ...($kind === 'entry' && $model->type === 'news' ? ['published_at'] : [])],
             'event' => ['slug','title','h1','seo_title','seo_description',
                 'category','date','excerpt','body','cover_image','section_slug',
                 'ends_on','related_entries'],
@@ -254,6 +254,15 @@ final class MuseumExportContentVerifier
             }
             if (($row[$field] ?? null) !== $value) {
                 throw new RuntimeException('Exported field does not match approved CMS source: '.$field);
+            }
+        }
+        if ($kind === 'entry' && $model->type === 'news') {
+            // The public news chronology is an exact projection of the existing
+            // approved publication instant. Missing, malformed or edited dates
+            // must fail independently of the rehashed manifest.
+            $expectedPublishedAt = $model->published_at?->toISOString();
+            if ($expectedPublishedAt === null || ($row['published_at'] ?? null) !== $expectedPublishedAt) {
+                throw new RuntimeException('Exported field does not match approved CMS source: published_at');
             }
         }
         if ($kind === 'entry') {

@@ -1,82 +1,69 @@
 import Link from "@/components/MuseumLink";
 import MuseumAnchor from "@/components/MuseumAnchor";
-import RichText from "@/components/RichText";
 import OfficialMuseumSourcePhotos from "@/components/OfficialMuseumSourcePhotos";
 import {content, entryPublicHref} from "@/data/content";
-import {officialMuseumNews, officialMuseumArchiveNews, museumNewsSourceIndex, museumNewsSourceSnapshot} from "@/data/official-museum-news";
+import {officialMuseumNews, officialMuseumArchiveNews} from "@/data/official-museum-news";
 
-/** Official recent news articles, not imaginary current-event dates or availability. */
-export default function OfficialMuseumNews(){
-  const published=new Map(content.entries.filter(e=>e.type==="news")
-    .map(e=>[e.slug,e]));
-  return <>
-  <section className="official-museum-programs museum-news-source"
-    aria-label="Последние новости действующего сайта музея">
-    <h2>Последние новости Санкт-Петербургского музея Хлеба</h2>
-    <p>Перенесены <strong>{officialMuseumNews.length} действительных новостей</strong>
-      {" "}с <MuseumAnchor href={museumNewsSourceIndex} target="_blank" rel="noopener noreferrer">
-      официального сайта музея ↗</MuseumAnchor> (снимок {museumNewsSourceSnapshot.slice(0,10)}).
-      Дата публикации новости не означает дату проведения события.
-      Сведения о доступности программы и билетах уточняйте на исходной странице.</p>
-    <div className="official-museum-program-grid">
-      {officialMuseumNews.map(item=>{
-        const editor=published.get(item.slug);
-        return <article className="official-museum-program-card" key={item.slug}>
-          <p className="official-museum-program-number">Новость от {item.published_on.split("-").reverse().join(".")}</p>
-          <h3><Link href={`/news/${item.slug}/`}>{editor?.title?.trim() || item.title}</Link></h3>
-          <OfficialMuseumSourcePhotos photos={item.image_links} label={item.title} limit={2}/>
-          <p>{editor?.excerpt?.trim() || item.intro}</p>
-          <details>
-            <summary>Прочитать сообщение музея</summary>
-            <div className="official-museum-program-body"><RichText html={editor?.body?.trim() || item.html}/></div>
-          </details>
+import {buildNewsFeed, type NewsFeedItem} from "@/data/news-feed";
+
+function shortIntro(text:string){
+  const plain=text.trim().replace(/\s+/gu," ");
+  const words=plain.split(" ");
+  let out="";
+  for (const word of words) {
+    const next=out ? out+" "+word : word;
+    if (next.length>176) return out ? out.replace(/[,;:–—-]+$/u,"")+"…" : "…";
+    out=next;
+  }
+  return out;
+}
+
+function NewsCards({items}:{items:NewsFeedItem[]}){
+  return <div className="official-museum-program-grid">
+      {items.map(({slug,day,entry,original})=>{
+        const title=entry?.title?.trim()||original?.title||"";
+        const href=entry?entryPublicHref(entry):"/news/"+slug+"/";
+        const cover=entry?.media?.[0];
+        const excerpt=entry?.excerpt?.trim()||original?.intro;
+        return <article className="official-museum-program-card" key={slug} data-news-slug={slug}>
+          <p className="official-museum-program-number"><time dateTime={day}>{day.split("-").reverse().join(".")}</time></p>
+          <h3><Link href={href}>{title}</Link></h3>
+          {cover
+            ? <div className="official-museum-source-photos"><img src={cover.src} alt={cover.alt} loading="lazy" decoding="async" width={cover.width} height={cover.height}/></div>
+            : <OfficialMuseumSourcePhotos photos={original?.image_links} label={title} limit={2}/>}
+          {excerpt && <p>{shortIntro(excerpt)}</p>}
           <div className="official-museum-program-links">
-            {editor && <Link href={entryPublicHref(editor)} className="text-link">
-              Редакция на новом сайте →</Link>}
-            <MuseumAnchor className="text-link" href={item.source_url}
-              target="_blank" rel="noopener noreferrer">Оригинальная новость ↗</MuseumAnchor>
+            <Link className="text-link" href={href}>Читать новость →</Link>
+            {original && <MuseumAnchor className="text-link" href={original.source_url} rel="noopener noreferrer">Оригинал ↗</MuseumAnchor>}
           </div>
         </article>;
       })}
-    </div>
-    <p className="official-museum-program-warning">
-      Это последние десять публикаций с первой страницы официального списка.
-      Исторический архив приведён отдельно ниже. Оригинальные фотографии музея используются в рабочем прототипе.
-    </p>
-  </section>
-  <section className="official-museum-programs museum-news-archive"
-    aria-label="Исторический архив новостей музея">
-    <h2>Архив новостей музея</h2>
-    <p>Дополнительно перенесены {officialMuseumArchiveNews.length} подлинных архивных новостей
-      с официальных страниц музея. Это прошлые публикации, а не действующее расписание.
-      Для объявлений-плакатов показаны оригинальные музейные изображения, без распознавания и пересказа.</p>
-    <details>
-      <summary>Показать {officialMuseumArchiveNews.length} архивных публикаций</summary>
-      <div className="official-museum-program-grid">
-        {officialMuseumArchiveNews.map(item=>{
-          const editor=published.get(item.slug);
-          return <article className="official-museum-program-card" key={item.slug}>
-            <p className="official-museum-program-number">Архивная публикация от {item.published_on.split("-").reverse().join(".")}</p>
-            <h3><Link href={`/news/${item.slug}/`}>{editor?.title?.trim() || item.title}</Link></h3>
-            <OfficialMuseumSourcePhotos photos={item.image_links} label={item.title} limit={2}/>
-            {item.image_only && !editor ? <p>Оригинальное объявление опубликовано музеем в виде изображения. Его можно посмотреть по исходной ссылке.</p>
-              : <p>{editor?.excerpt?.trim() || item.intro}</p>}
-            {(editor?.body?.trim() || item.html) && <p>
-              <Link className="text-link" href={`/news/${item.slug}/`}>
-                Читать полный текст архивной новости →
-              </Link>
-            </p>}
-            <div className="official-museum-program-links">
-              {editor && <Link href={entryPublicHref(editor)} className="text-link">Редакция на новом сайте →</Link>}
-              <MuseumAnchor className="text-link" href={item.source_url} target="_blank"
-                rel="noopener noreferrer">Оригинальная архивная новость ↗</MuseumAnchor>
-            </div>
-          </article>;
-        })}
-      </div>
-    </details>
-    <p className="official-museum-program-warning">Архив на этой странице не претендует на полноту
-      всех лет существования музея. Новые источники добавляются по мере достоверной сверки.</p>
-  </section>
-  </>;
+  </div>;
+}
+
+const FIRST=12;
+const GROUP=24;
+const stampLabel=(d:string)=>d.split("-").reverse().join(".");
+export default function OfficialMuseumNews({limit}:{limit?:number}={}){
+  const rows=buildNewsFeed(officialMuseumNews,officialMuseumArchiveNews,content.entries,Date.now());
+  if (!rows.length) return null;
+  const rest=limit===undefined?rows.slice(FIRST):[];
+  return <section className="official-museum-programs museum-news-source" aria-label="Лента новостей">
+    {limit!==undefined && <div className="section-title-row"><h2>Последние новости</h2><Link href="/news/" className="text-link">Все новости →</Link></div>}
+    {limit===undefined && <><h2>Публикации</h2><p>Дата публикации новости не означает дату проведения события.</p></>}
+    <NewsCards items={rows.slice(0,limit??FIRST)}/>
+    {rest.length>0 && <section className="museum-news-pages" aria-labelledby="news-more">
+      <h2 id="news-more">Ранее в новостях</h2>
+      <p>Всего публикаций: {rows.length}. Разверните нужную группу по датам.</p>
+      {Array.from({length:Math.ceil(rest.length/GROUP)},(_,i)=>{
+        const group=rest.slice(i*GROUP,(i+1)*GROUP);
+        return <details className="museum-news-page" key={group[0].slug}>
+          <summary>Показать публикации {FIRST+i*GROUP+1}–{FIRST+i*GROUP+group.length}
+            <span> · {stampLabel(group[0].day)} — {stampLabel(group[group.length-1].day)}</span>
+          </summary>
+          <NewsCards items={group}/>
+        </details>;
+      })}
+    </section>}
+  </section>;
 }
